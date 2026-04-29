@@ -1,14 +1,14 @@
 # Miniguia de Estudos com IA: Quality Engineering e Testes de APIs usando NotebookLM
 
 ## Sobre o Projeto
-Este projeto explora o uso do NotebookLM como ferramenta de aprendizagem ativa para estudar fundamentos de Quality Engineering e testes de APIs.
-A proposta foi utilizar Inteligência Artificial não apenas para obter respostas, mas como apoio na construção de conhecimento, experimentação de prompts e consolidação de referências.
-Este repositório documenta o processo completo: curadoria de fontes, engenharia de prompts, dificuldades encontradas e o miniguia final gerado.
+Este projeto explora o uso do NotebookLM como ferramenta de aprendizagem.
+Este repositório apresenta um estudo realizado com o apoio do NotebookLM, desenvolvido como parte do desafio de Bootcamp CI&T - Do Prompt ao Agente da DIO
+Repositório documenta o processo de: curadoria de fontes, engenharia de prompts, dificuldades encontradas e o miniguia final.
 
 ---
 
 ## Objetivos
-- Compreender fundamentos de Quality Engineering
+- Compreender fundamentos de qualidade
 - Revisar boas práticas em testes de APIs
 - Explorar como IA pode apoiar aprendizado técnico
 - Criar prompts reutilizáveis para futuras revisões
